@@ -1,0 +1,33 @@
+.hero {
+  text-align: center;
+  padding: 80px 16px;
+}
+
+.hero h1 {
+  font-size: 32px;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  max-width: 620px;
+  margin: auto;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* Breadcrumb - hidden by default (desktop) */
+.breadcrumb {
+  display: none;
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 12px;
+}
+
+/* Show breadcrumb only on mobile */
+@media (max-width: 768px) {
+  .breadcrumb {
+    display: block;
+  }
+}

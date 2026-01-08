@@ -1,0 +1,164 @@
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 48px 24px 24px;
+  font-size: 13px;
+}
+
+/* TOP */
+.top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+}
+
+.title {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.text {
+  margin-bottom: 8px;
+}
+
+.small {
+  font-size: 11px;
+  color: #aaa;
+  margin-top: 8px;
+}
+
+.mt {
+  margin-top: 16px;
+}
+
+/* Newsletter */
+.newsletter {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.newsletter input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+}
+
+.newsletter button {
+  background: transparent;
+  border: 1px solid #666;
+  color: #fff;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+/* Currency */
+.currency {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.currency img {
+  width: 16px;     /* adjust as needed */
+  height: 12px;
+  object-fit: cover;
+}
+
+/* Divider */
+.divider {
+  border: none;
+  border-top: 1px solid #222;
+  margin: 32px 0;
+}
+
+/* BOTTOM */
+.bottom {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+}
+
+.item {
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+/* Social */
+.socials {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.socials img {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #666;
+  border-radius: 50%;
+  padding: 6px;
+}
+
+/* Payments */
+.payments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.payments img {
+  height: 24px;
+  background: #fff;
+  padding: 4px;
+  border-radius: 4px;
+}
+
+/* Copyright */
+.copy {
+  text-align: center;
+  margin-top: 32px;
+  font-size: 11px;
+  color: #aaa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .top,
+  .bottom {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter {
+    flex-direction: column;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .top {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .bottom {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .newsletter {
+    flex-direction: column;
+  }
+
+  .payments img {
+    height: 22px;
+  }
+
+  .copy {
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,14 @@
+.sidebar {
+  border-right: 1px solid #eee;
+  padding-right: 16px;
+}
+
+.group {
+  margin-top: 16px;
+}
+
+.option {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 8px;
+}

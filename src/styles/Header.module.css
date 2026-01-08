@@ -1,0 +1,175 @@
+.header {
+  width: 100%;
+}
+
+/* TOP BAR */
+.topBar {
+  background: #000;
+  padding: 6px 0;
+}
+
+.topItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e53935;
+  font-size: 12px;
+}
+
+.topItem img {
+  width: 12px;
+  height: 12px;
+}
+
+.desktopOnly {
+  display: flex;
+  justify-content: space-around;
+}
+
+.mobileOnly {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+  color: #e53935;
+  font-size: 12px;
+}
+
+/* MAIN HEADER */
+.mainHeader {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr auto; 
+  align-items: center;
+  padding: 16px 24px;
+  border-bottom: 1px solid #eee;
+}
+
+
+.leftGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menuIcon {
+  display: none;
+  width: 18px;
+  height: 18px;
+  cursor: pointer;
+}
+
+.brandIcon {
+  width: 28px;
+  height: 28px;
+}
+
+.logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 22px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+
+.rightIcons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.rightIcons img {
+  width: 18px;
+  height: 18px;
+}
+
+.langSelect {
+  border: none;
+  background: transparent;
+  font-size: 13px;
+}
+
+.leftGroup {
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.rightIcons {
+  justify-self: end;     /* ✅ keeps icons on the right */
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+
+/* MOBILE BREADCRUMB */
+.mobileBreadcrumb {
+  display: none;
+  font-size: 12px;
+  color: #aaa;
+  padding: 10px 16px;
+}
+
+/* MOBILE MENU */
+.mobileMenu {
+  display: none;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+  .desktopOnly {
+    display: none;
+  }
+
+  .topItem img,
+  .mobileOnly img {
+    width: 10px;   /* smaller icon */
+    height: 10px;
+  }
+
+  
+  .mobileOnly {
+    display: flex;
+  }
+
+  .menuIcon {
+    display: block;
+  }
+
+  .mobileBreadcrumb {
+    display: block;
+  }
+
+  .mobileMenu {
+    display: block;
+    padding: 16px;
+    border-bottom: 1px solid #eee;
+  }
+}
+
+/* DESKTOP NAV BELOW LOGO */
+.desktopNav {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.desktopNav a {
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111;
+}
+
+/* HIDE DESKTOP NAV ON MOBILE */
+@media (max-width: 768px) {
+  .desktopNav {
+    display: none;
+  }
+}
